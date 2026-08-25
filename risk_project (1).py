@@ -23,6 +23,8 @@ display(df.head())
 df = pd.read_csv('sample_loan_data.csv')
 display(df.head())
 
+#test comment for git 
+
 df.info()
 
 df = pd.read_csv('sample_loan_data.csv')
